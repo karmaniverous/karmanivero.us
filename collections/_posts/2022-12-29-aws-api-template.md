@@ -115,10 +115,10 @@ Everybody understands `.env` environment variable files, so that seemed to be a 
 
 So I eliminated this dependency and am relying instead on my own [`get-dotenv`](https://www.npmjs.com/package/@karmaniverous/get-dotenv) package, which adds some handy features to the very robust [`dotenv-cli`](https://www.npmjs.com/package/dotenv-cli) tool, actually does everything the plugin only promises, and works like a charm.
 
-Because of this, you will almost NEVER run `sls` directly! Instead, you will preface it with `npx getdotenv` and specify your `.env` file directories & target environment, like this:
+Because of this, you will almost NEVER run `sls` directly! Instead, you will preface it with `npx --no -- getdotenv` and specify your `.env` file directories & target environment, like this:
 
 ```bash
-npx getdotenv -p ./ ./env -e dev -- sls deploy --verbose
+npx --no -- getdotenv -p ./ ./env -e dev -- sls deploy --verbose
 ```
 
 ... except you wouldn't do THAT either, because this command is now encapsulated in the package script `npm run deploy`.
@@ -362,7 +362,7 @@ Follow these steps to prepare your AWS account to receive your deployment. Where
 1. Run the following command to create an API Gateway custom domain at `<API_SUBDOMAIN>.<ROOT_DOMAIN>`.
 
    ```bash
-   npx getdotenv -- sls create_domain
+   npx --no -- getdotenv -- sls create_domain
    ```
 
 That's it. You're now all set to deploy to any Stage at AWS!
