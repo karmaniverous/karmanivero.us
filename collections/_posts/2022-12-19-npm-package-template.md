@@ -644,7 +644,7 @@ There are several ways to accomplish these:
 1. Run `npm install c:/package-path/my-package` to install your package as a
    file dependency in another package. This will enable you to test your
    `import` and `require` entry points without publishing to NPM. Run a global
-   install or use `npx mycli` to test your CLI entry points.
+   install or use `npx --no mycli` to test your CLI entry points.
 
 1. [Publish a release](#create--publish-a-release) to NPM with a pre-release
    version number. Then run `npm install my-package 0.0.1-0` (reflecting the
