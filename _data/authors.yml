@@ -1,7 +1,7 @@
 Jason Williscroft:
   name: "Jason Williscroft"
   avatar: "/assets/images/bio-photo.jpg"
-  bio: "<em>resume bullets<br />may read differently at the<br />threshold of heaven</em>"
+  bio: "<em>resume bullets<br />may read differently at the<br />threshold of heaven</em><br /><br />Software engineer on Bali. Founder of <a href='https://johngalt.id'>John Galt Services</a>."
   links:
     - label: "X"
       icon: "fa-brands fa-square-x-twitter"

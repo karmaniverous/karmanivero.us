@@ -63,6 +63,11 @@ $base0f: #b18a3d !default;
   }
 }
 
+/* The theme removes the underline from links beside the author, so a link in the bio looks like plain text. */
+.author__content .author__bio a {
+  text-decoration: underline;
+}
+
 .page__footer {
   color: #fff !important; // override
 }

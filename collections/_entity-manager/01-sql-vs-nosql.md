@@ -1,4 +1,6 @@
 ---
+date: 2024-09-19
+last_modified_at: 2025-11-21
 title: SQL vs NoSQL
 excerpt: A well-tuned NoSQL database can outperform an RDBMS by orders of magnitude at scale... but not for free! **Entity Manager** helps close the gap.
 header:

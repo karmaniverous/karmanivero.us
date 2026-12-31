@@ -1,4 +1,5 @@
 ---
+date: 2023-01-10
 title: A Modern Agile Project Manifesto
 excerpt: A battle-tested, all-inclusive starting point for a modern Agile project.
 header:

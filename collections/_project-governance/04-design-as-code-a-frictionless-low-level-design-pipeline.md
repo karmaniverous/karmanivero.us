@@ -1,4 +1,5 @@
 ---
+date: 2024-10-21
 title: "Design as Code: A Frictionless Low-Level Design Pipeline"
 excerpt: "A frictionless low-level design process that integrates with your dev cycle and puts design artifacts at a peer level with the rest of your codebase."
 header:

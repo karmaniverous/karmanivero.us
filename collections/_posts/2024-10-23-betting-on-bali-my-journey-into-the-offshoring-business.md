@@ -12,6 +12,9 @@ tags:
   - offshoring
 ---
 
+**Note, December 2026:** this is where John Galt Services started. The bet on Bali stands, but the business has changed. Today [John Galt Services](https://johngalt.id) takes over software that people have inherited or outgrown.
+{: .notice--info}
+
 <figure class="align-left drop-image">
     <img src="/assets/images/betting-on-bali-square.jpg">
 </figure>

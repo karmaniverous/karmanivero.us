@@ -1,4 +1,5 @@
 ---
+date: 2024-10-17
 title: "Git Flow By Example: Writing Down Your Version Control Process"
 excerpt: If you haven’t written down your project’s version control process in all its unique glory, then you don’t have one!
 header:

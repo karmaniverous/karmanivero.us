@@ -1,4 +1,5 @@
 ---
+date: 2024-10-18
 title: "Turning the Crank: Design as a Mechanical Process"
 excerpt: "What a good design artifact looks like, what they're actually for, and how to use them efficiently to achieve a better outcome for your project."
 header:
