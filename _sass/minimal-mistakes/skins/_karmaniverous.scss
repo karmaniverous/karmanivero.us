@@ -93,8 +93,13 @@ li > .button-row--left {
   align-items: center;
 }
 
-.page__footer-follow .love {
+.page__footer-follow .love,
+.page__footer-company {
   font-size: 0.75em;
+}
+
+.page__footer-company a {
+  font-weight: bold;
 }
 
 .page__footer-follow .social-icons li {
