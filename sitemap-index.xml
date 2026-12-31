@@ -9,9 +9,9 @@ permalink: /sitemap-index.xml
     <loc>{{ site.url }}/sitemap.xml</loc>
   </sitemap>
 
-  {% for repo in site.data.docs_sites %}
+  {% for repo in site.data.docs_sites %}{% unless repo.sitemap == false %}
   <sitemap>
     <loc>https://docs.karmanivero.us/{{ repo.name }}/sitemap.xml</loc>
   </sitemap>
-  {% endfor %}
+  {% endunless %}{% endfor %}
 </sitemapindex>

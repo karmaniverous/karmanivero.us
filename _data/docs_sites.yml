@@ -1,5 +1,6 @@
 # Repos with a TypeDoc site at https://docs.karmanivero.us/<name>/.
 # Drives sitemap-index.xml and llms.txt. Keep sorted; add a repo when its docs site goes live.
+# Set `sitemap: false` if the docs site has no sitemap.xml, to keep it out of sitemap-index.xml.
 - name: aws-api-gateway-tools
   description: "Tools and get-dotenv plugin for AWS API Gateway (REST APIs, stage cache, API keys)."
 - name: aws-cognito-tools
@@ -10,6 +11,9 @@
   description: "Guarded AWS X-Ray capture utilities for AWS SDK v3 clients."
 - name: batch-process
   description: "Process items asynchronously in a throttled, batched operation."
+- name: batchable
+  description: "Deprecated: use batch-process. A base class that supports throttled, batched async operations."
+  sitemap: false
 - name: cached-axios
   description: "Tag-aware caching for Axios: stable cache IDs, simple tag invalidation, and a drop-in Orval mutator on top of axios-cache-interceptor."
 - name: controlled-proxy
@@ -42,6 +46,9 @@
   description: "Secure file browser, markdown viewer, and webhook gateway with Mermaid rendering, PDF/DOCX export and expiring share links."
 - name: jeeves-watcher
   description: "Filesystem watcher that keeps a Qdrant vector store in sync with document changes. Config-driven rules engine, semantic search API, and CLI."
+- name: loggable
+  description: "Deprecated: use controlled-proxy. Add an external logger to a class and enable internal logging by log level."
+  sitemap: false
 - name: mock-db
   description: "Mock DynamoDB-style query & scan behavior with local JSON data."
 - name: n8n-nodes-openclaw
@@ -50,12 +57,16 @@
   description: "A feature-rich NPM package template for TypeScript projects."
 - name: react-component-npm-package-template-ts
   description: "A React component library template for TypeScript with ESM-only bundling, Vite playground, Vitest, ESLint/Prettier, TypeDoc and release-it."
+- name: repo-tools
+  description: "Shared tooling for karmaniverous repos: config presets, synced files, release config, and a single verify command."
 - name: rrstack
   description: "Manage a stack of RRULEs."
 - name: serify-deserify
   description: "Reversibly transform unserializable values into serializable ones. Includes Redux middleware."
 - name: smoz
   description: "A TypeScript toolkit for AWS Lambda combining Serverless, Middy, OpenAPI 3.1 and Zod for schema-first apps."
+- name: stan
+  description: "Deprecated: use stan-cli. The original single-package STAN CLI."
 - name: stan-cli
   description: "STAN Tames Autoregressive Nonsense: a CLI that bridges your IDE with your favorite LLM for design-first, AI-assisted development."
 - name: stan-context
