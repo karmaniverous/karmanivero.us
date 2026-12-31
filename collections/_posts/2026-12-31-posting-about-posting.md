@@ -14,7 +14,7 @@ tags:
 ---
 
 <figure class="align-left drop-image">
-  <img src="/assets/images/posting-about-posting-square.png">
+  <img src="/assets/images/posting-about-posting-square.png" alt="">
 </figure>
 
 There's a standing rule, in writing, for any AI that drafts my social posts: no posting about posting. The reason is in there too. "It's navel-gazing and boring."
