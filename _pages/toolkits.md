@@ -1,6 +1,6 @@
 ---
 permalink: /toolkits/
-excerpt: "Why reinvent the wheel? I've been running software projects & putting code into production for nearly 40 years... and I've been keeping notes."
+excerpt: "Why reinvent the wheel? I've been running software projects & putting code into production for over 40 years... and I've been keeping notes."
 title: Toolkits
 layout: single
 author_profile: true
@@ -21,7 +21,7 @@ header:
 
 Why reinvent the wheel?
 
-I've been running software projects large & small and putting code into production for nearly 40 years. If anything sets me apart from most of the other old guys in the field, it's this: **I've been keeping notes.**
+I've been running software projects large & small and putting code into production for over 40 years. If anything sets me apart from most of the other old guys in the field, it's this: **I've been keeping notes.**
 
 I won't claim that the tools below will solve all of your problems. But most of them have been through the wringer more than once, and starting even one rung up any ladder is usually _way_ better than starting from scratch!
 
