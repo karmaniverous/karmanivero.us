@@ -30,7 +30,7 @@ en: &DEFAULT_EN
   related_label: "You may also enjoy"
   follow_label: "Contact"
   love_label: 'Built for you with ❤️ on <a href="/bali/">Bali</a>!'
-  company_label: 'Need software built? My company, <a href="https://johngalt.id">John Galt Services</a>, gets it done fast, right, and for less than you’d expect.'
+  company_label: 'Need to build a new software product or rescue an existing one? <a href="https://johngalt.id">John Galt Services</a> gets it done fast, right, and for less than you’d expect.'
   feed_label: " "
   powered_by: "Powered by"
   website_label: "Website"
