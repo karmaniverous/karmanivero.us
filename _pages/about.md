@@ -28,7 +28,7 @@ I enlisted in the U.S. Marine Corps in 1988. Three years later I went to the U.S
 <figure class="half">
     <img src="/assets/images/jason-boot-camp.webp" width="960" height="720" style="aspect-ratio: 4 / 3; object-fit: cover;" alt="Three Marine recruits in camouflage during a rifle issue; the one in the middle looks down at his rifle">
     <img src="/assets/images/jason-at-sea.webp" width="1200" height="824" style="aspect-ratio: 4 / 3; object-fit: cover;" alt="Jason Williscroft on the deck of a ship, arms crossed, with a warship on the horizon">
-    <figcaption>Boot camp in San Diego, 1988: that's me in the middle, at my first weapons issue. The Persian Gulf, 1997: I'm on the deck of a captured oil tanker, and the ship behind me is mine, USS <em>Rodney M. Davis</em>.</figcaption>
+    <figcaption>Boot camp in San Diego, 1988: that's me in the middle, at my first weapons issue. The Persian Gulf, 1997: I'm on the deck of a captured oil tanker, wearing the cap of my ship, USS <em>Rodney M. Davis</em>.</figcaption>
 </figure>
 
 I hung up my uniform in 2000 and helped found a number of technology startups, always in a product development role. In 2008 I landed my first "real" job, writing software for order entry & execution on the floor of the Chicago Board Options Exchange. Along the way I built a real-time trading system and co-invented the options industry's first universal allocation method.
@@ -59,7 +59,7 @@ In 2019 I moved to Bali. The problems got more interesting immediately.
 
 - [Engineered Qualia](/engineered-qualia/): can an AI that reflects on itself learn to stop making things up?
 
-- [Poodle Wars](/poodle-wars/): love letters to killer poodles. You've been warned.
+- [Poodle Wars](/poodle-wars/): I got ChatGPT to write love letters to killer poodles. You've been warned.
 
 There are plenty more in the [archive](/blog/), and my [Karmic Rules for Writing Pretty Good Code](https://github.com/karmaniverous/rules/) are a work in progress. That's the best kind.
 
