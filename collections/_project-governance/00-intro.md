@@ -1,4 +1,5 @@
 ---
+date: 2025-04-12
 title: Project Governance Toolkit
 excerpt: Running a software development project is hard, but it’s way easier if you have a plan!
 permalink: /toolkits/project-governance/intro/

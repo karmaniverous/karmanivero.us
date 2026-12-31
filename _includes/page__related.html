@@ -82,7 +82,10 @@
     {% comment %} Calculate the comparison page's age in days, applying the default when needed. {% endcomment %}
     {% assign postDate = post.date | date: '%s' | plus: 0.0 %}
     {% assign ageInSeconds = now | minus: postDate %}
-    {% if ageInSeconds < 60 %}
+    {% if post.collection and post.collection != 'posts' %}
+      {% comment %} Project & toolkit pages are kept current, so their publication date says nothing about their relevance. {% endcomment %}
+      {% assign ageInDays = defaultAge %}
+    {% elsif ageInSeconds < 60 %}
       {% assign ageInDays = defaultAge %}
     {% else %}
       {% assign ageInDays = ageInSeconds | divided_by: 86400.0 %}

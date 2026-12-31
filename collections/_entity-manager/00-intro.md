@@ -1,4 +1,5 @@
 ---
+date: 2025-04-12
 title: Meet Entity Manager!
 excerpt: NoSQL shifts the burden of complexity from the database platform to the developer. **Entity Manager** sweeps it under the rug!
 permalink: /projects/entity-manager/intro/

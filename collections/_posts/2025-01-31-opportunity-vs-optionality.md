@@ -12,6 +12,9 @@ tags:
   - johngalt
 ---
 
+**Note, December 2026:** I wrote this when John Galt Services was an offshoring shop. It's a software consultancy now ([see what we do](https://johngalt.id)), which rather proves the point about optionality.
+{: .notice--info}
+
 <figure class="align-left drop-image">
     <img src="/assets/images/opportunity-vs-optionality-square.jpg">
 </figure>

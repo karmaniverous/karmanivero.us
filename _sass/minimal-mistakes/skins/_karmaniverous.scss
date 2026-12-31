@@ -63,6 +63,11 @@ $base0f: #b18a3d !default;
   }
 }
 
+/* The theme gives links in the bio no style of their own. */
+.author__bio a {
+  text-decoration: underline;
+}
+
 .page__footer {
   color: #fff !important; // override
 }

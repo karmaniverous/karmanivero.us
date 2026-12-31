@@ -121,7 +121,7 @@ analytics:
 author:
   name: "Jason Williscroft"
   avatar: "/assets/images/bio-photo.jpg"
-  bio: "<em>resume bullets<br />may read differently at the<br />threshold of heaven</em>"
+  bio: "<em>resume bullets<br />may read differently at the<br />threshold of heaven</em><br /><br />Software engineer on Bali. Founder of <a href='https://johngalt.id'>John Galt Services</a>."
   # email:
   links:
     - label: "X"
@@ -373,12 +373,15 @@ defaults:
       toc_sticky: true
       toc: true
 
+# Sorting by slug (the file name) keeps the numbered pages in order: by default Jekyll sorts by date.
 collections:
   entity-manager:
     output: true
+    sort_by: slug
     permalink: projects/:collection/:path/
   project-governance:
     output: true
+    sort_by: slug
     permalink: toolkits/:collection/:path/
 
 after_footer_scripts:

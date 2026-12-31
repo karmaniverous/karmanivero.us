@@ -1,4 +1,5 @@
 ---
+date: 2025-04-12
 title: Entity Manager Configuration
 excerpt: Entity Manager enables efficient put, get, and query operations across entity relationships, indexes, and sharded partitions in a NoSQL database.
 permalink: /projects/entity-manager/configuration/

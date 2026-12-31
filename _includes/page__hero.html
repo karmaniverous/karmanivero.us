@@ -32,7 +32,12 @@
             {{ paginator.page -}}
           {%- endunless %}
         {% else %}
-          {{ page.title | default: site.title | markdownify | remove: '<p>' | remove: '</p>' }}
+          {% comment %} Front matter can set a heading that differs from the title, which search engines show. {% endcomment %}
+          {% assign heading = page.heading | default: page.title | default: site.title %}
+          {% if page.heading and paginator.page > 1 %}
+            {% assign heading = heading | append: ' - page ' | append: paginator.page %}
+          {% endif %}
+          {{ heading | markdownify | remove: '<p>' | remove: '</p>' }}
         {% endif %}
       </h1>
       {% if page.tagline %}

@@ -1,4 +1,5 @@
 ---
+date: 2025-04-12
 title: "Entity Manager: A Demonstration"
 excerpt: Presenting a step-by-step Typescript implementation of a realistic data model against DynamoDB, with the help of Entity Manager.
 permalink: /projects/entity-manager/demo/

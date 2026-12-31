@@ -1,4 +1,5 @@
 ---
+date: 2025-04-12
 title: Evolving a NoSQL Database Schema
 excerpt: In a NoSQL environment, **Entity Manager** organizes the physical distribution of data to support efficient query operations.
 permalink: /projects/entity-manager/evolving-a-nosql-db-schema/
